@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0A0D14;
+  --fg: #F4F5F7;
+  --cyan: #00C7E6;
+  --silver: #C9CCD1;
+  --gblue: #1E2A38;
+}
+
+html, body {
+  scroll-behavior: smooth;
+}
